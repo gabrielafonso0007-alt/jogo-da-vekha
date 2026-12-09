@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b1020" />
+  <meta name="description" content="Jogue Jogo da Velha: desafie uma pessoa no mesmo dispositivo." />
+  <title>Jogo da Velha</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <div class="eyebrow">CLÁSSICO • DOIS JOGADORES</div>
+      <h1>Jogo da <span>Velha</span></h1>
+      <p class="subtitle">Uma partida rápida. Uma rivalidade eterna.</p>
+    </header>
+
+    <section class="scoreboard" aria-label="Placar">
+      <div class="score-card active" id="cardX">
+        <span class="player-symbol x">X</span>
+        <span class="player-name">Jogador X</span>
+        <strong id="scoreX">0</strong>
+      </div>
+      <div class="score-card" id="cardDraw">
+        <span class="player-symbol draw">=</span>
+        <span class="player-name">Empates</span>
+        <strong id="scoreDraw">0</strong>
+      </div>
+      <div class="score-card" id="cardO">
+        <span class="player-symbol o">O</span>
+        <span class="player-name">Jogador O</span>
+        <strong id="scoreO">0</strong>
+      </div>
+    </section>
+
+    <section class="game-panel">
+      <div class="status-row">
+        <div>
+          <span class="status-label">VEZ DE</span>
+          <p id="status" aria-live="polite"><b class="x">X</b> Jogador X</p>
+        </div>
+        <span class="round-tag" id="roundTag">RODADA 1</span>
+      </div>
+
+      <div class="board" id="board" role="grid" aria-label="Tabuleiro do jogo da velha">
+        <button class="cell" data-index="0" role="gridcell" aria-label="Casa 1"></button>
+        <button class="cell" data-index="1" role="gridcell" aria-label="Casa 2"></button>
+        <button class="cell" data-index="2" role="gridcell" aria-label="Casa 3"></button>
+        <button class="cell" data-index="3" role="gridcell" aria-label="Casa 4"></button>
+        <button class="cell" data-index="4" role="gridcell" aria-label="Casa 5"></button>
+        <button class="cell" data-index="5" role="gridcell" aria-label="Casa 6"></button>
+        <button class="cell" data-index="6" role="gridcell" aria-label="Casa 7"></button>
+        <button class="cell" data-index="7" role="gridcell" aria-label="Casa 8"></button>
+        <button class="cell" data-index="8" role="gridcell" aria-label="Casa 9"></button>
+      </div>
+
+      <div class="actions">
+        <button class="btn btn-primary" id="newRound">Nova rodada <span>↻</span></button>
+        <button class="btn btn-ghost" id="resetGame">Zerar placar</button>
+      </div>
+    </section>
+
+    <footer>Feito para jogar. <span>Quem perde começa a próxima?</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
